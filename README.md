@@ -5,11 +5,11 @@
 **A curated library of token-efficient prompts — for developers, creators, educators, and everyone.**<br>
 Every prompt ships with Lean, Balanced, and Max Quality variants.
 
-[![Live Site](https://img.shields.io/badge/Live%20Site-kishormorol.github.io%2Fpromptlean-7c3aed?style=for-the-badge&logo=github-pages&logoColor=white)](https://kishormorol.github.io/promptlean/)
+[![Live Site](https://img.shields.io/badge/Live%20Site-frontsteplabs.github.io%2Fpromptlean-7c3aed?style=for-the-badge&logo=github-pages&logoColor=white)](https://frontsteplabs.github.io/promptlean/)
 [![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-3b82f6?style=for-the-badge&logo=github)](https://github.com/kishormorol/promptlean/blob/main/contribute.html)
-[![Prompts](https://img.shields.io/badge/Prompts-120-f59e0b?style=for-the-badge)](https://kishormorol.github.io/promptlean/browse.html)
-[![Categories](https://img.shields.io/badge/Categories-14-ec4899?style=for-the-badge)](https://kishormorol.github.io/promptlean/browse.html)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-3b82f6?style=for-the-badge&logo=github)](https://github.com/frontsteplabs/promptlean/blob/main/contribute.html)
+[![Prompts](https://img.shields.io/badge/Prompts-120-f59e0b?style=for-the-badge)](https://frontsteplabs.github.io/promptlean/browse.html)
+[![Categories](https://img.shields.io/badge/Categories-14-ec4899?style=for-the-badge)](https://frontsteplabs.github.io/promptlean/browse.html)
 [![HF Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-promptlean--prompts-FFD21E?style=for-the-badge)](https://huggingface.co/datasets/kishormorol/promptlean-prompts)
 [![HF Space](https://img.shields.io/badge/%F0%9F%A4%97%20Space-live%20demo-FFD21E?style=for-the-badge)](https://huggingface.co/spaces/kishormorol/promptlean)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22798628-1682D4?style=for-the-badge)](https://doi.org/10.5281/zenodo.22798628)
@@ -62,16 +62,16 @@ Every prompt detail page also includes a **Model × Variant comparison table** �
 All prompts are available as a raw JSON endpoint — no key, no auth:
 
 ```
-https://raw.githubusercontent.com/kishormorol/promptlean/main/data/prompts.json
+https://raw.githubusercontent.com/frontsteplabs/promptlean/main/data/prompts.json
 ```
 
 ```js
 const { prompts } = await fetch(
-  'https://raw.githubusercontent.com/kishormorol/promptlean/main/data/prompts.json'
+  'https://raw.githubusercontent.com/frontsteplabs/promptlean/main/data/prompts.json'
 ).then(r => r.json());
 ```
 
-CORS is open (`access-control-allow-origin: *`). Full docs on the [About page](https://kishormorol.github.io/promptlean/about.html#api).
+CORS is open (`access-control-allow-origin: *`). Full docs on the [About page](https://frontsteplabs.github.io/promptlean/about.html#api).
 
 ---
 
@@ -92,7 +92,7 @@ CORS is open (`access-control-allow-origin: *`). Full docs on the [About page](h
 | Well-being & Mental Health | Daily Reflection Coach |
 | General Purpose | Problem Reframing Toolkit |
 
-→ **[Browse all new prompts](https://kishormorol.github.io/promptlean/browse.html)**
+→ **[Browse all new prompts](https://frontsteplabs.github.io/promptlean/browse.html)**
 
 ---
 
@@ -117,7 +117,7 @@ CORS is open (`access-control-allow-origin: *`). Full docs on the [About page](h
 | Safety & Crisis Support | 4 | Compassionate Crisis Response · Boundary-Setting Script · Personal Safety Plan Builder · Conflict De-escalation Guide |
 | Supportive Conversation | 1 | Active Listening & Emotional Support |
 
-→ **[Browse all prompts](https://kishormorol.github.io/promptlean/browse.html)**
+→ **[Browse all prompts](https://frontsteplabs.github.io/promptlean/browse.html)**
 
 ---
 
@@ -144,12 +144,12 @@ Each prompt detail page shows a **Model × Variant matrix** with color-coded qua
 
 | Page | URL |
 |------|-----|
-| Home | [`/`](https://kishormorol.github.io/promptlean/) |
-| Browse | [`/browse.html`](https://kishormorol.github.io/promptlean/browse.html) — search, filter by category/tag/budget/saved |
-| Prompt detail | [`/prompt.html?id=...`](https://kishormorol.github.io/promptlean/prompt.html?id=code-review) — variants, playground, diff, cost estimator, workflow, community tabs |
-| Compare | [`/compare.html`](https://kishormorol.github.io/promptlean/compare.html) — 3-column side-by-side view |
-| About | [`/about.html`](https://kishormorol.github.io/promptlean/about.html) — includes API docs |
-| Contribute | [`/contribute.html`](https://kishormorol.github.io/promptlean/contribute.html) — prompt builder + community variant guide |
+| Home | [`/`](https://frontsteplabs.github.io/promptlean/) |
+| Browse | [`/browse.html`](https://frontsteplabs.github.io/promptlean/browse.html) — search, filter by category/tag/budget/saved |
+| Prompt detail | [`/prompt.html?id=...`](https://frontsteplabs.github.io/promptlean/prompt.html?id=code-review) — variants, playground, diff, cost estimator, workflow, community tabs |
+| Compare | [`/compare.html`](https://frontsteplabs.github.io/promptlean/compare.html) — 3-column side-by-side view |
+| About | [`/about.html`](https://frontsteplabs.github.io/promptlean/about.html) — includes API docs |
+| Contribute | [`/contribute.html`](https://frontsteplabs.github.io/promptlean/contribute.html) — prompt builder + community variant guide |
 
 ---
 
@@ -171,7 +171,7 @@ PromptLean is the only prompt library that gives you **three token-optimized var
 
 ### Add a new prompt
 
-All prompts live in [`data/prompts.json`](data/prompts.json). Use the **[Prompt Builder](https://kishormorol.github.io/promptlean/contribute.html)** on the contribute page to generate the correct JSON, then open a PR.
+All prompts live in [`data/prompts.json`](data/prompts.json). Use the **[Prompt Builder](https://frontsteplabs.github.io/promptlean/contribute.html)** on the contribute page to generate the correct JSON, then open a PR.
 
 **Schema:**
 ```json
@@ -223,7 +223,7 @@ Have a specialized take on an existing prompt? Create `community/{prompt-id}.jso
 
 Community variants appear as extra tabs on the prompt detail page. See [`community/code-review.json`](community/code-review.json) for a working example.
 
-Full contribution guidelines: [`contribute.html`](https://kishormorol.github.io/promptlean/contribute.html)
+Full contribution guidelines: [`contribute.html`](https://frontsteplabs.github.io/promptlean/contribute.html)
 
 ---
 
@@ -239,7 +239,7 @@ Full contribution guidelines: [`contribute.html`](https://kishormorol.github.io/
 ## Local development
 
 ```bash
-git clone https://github.com/kishormorol/promptlean.git
+git clone https://github.com/frontsteplabs/promptlean.git
 cd promptlean
 # open index.html in a browser, or serve with any static server:
 python -m http.server 8000

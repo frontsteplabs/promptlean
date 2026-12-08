@@ -11,8 +11,8 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.22798628
     description: "Concept DOI — always resolves to the latest release."
-repository-code: "https://github.com/kishormorol/promptlean"
-url: "https://kishormorol.github.io/promptlean/"
+repository-code: "https://github.com/frontsteplabs/promptlean"
+url: "https://frontsteplabs.github.io/promptlean/"
 license: MIT
 keywords:
   - ai-tools

@@ -11,11 +11,11 @@
 
 ## Live site
 
-https://kishormorol.github.io/promptlean/
+https://frontsteplabs.github.io/promptlean/
 
 ## Source code
 
-https://github.com/kishormorol/promptlean
+https://github.com/frontsteplabs/promptlean
 
 ## Categories (70 prompts)
 

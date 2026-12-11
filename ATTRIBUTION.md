@@ -79,4 +79,4 @@ Each prompt in `data/prompts.json` that was sourced externally includes a `sourc
 
 ---
 
-*If you are the author of a prompt included here and have concerns about attribution or use, please [open an issue](https://github.com/frontsteplabs/promptlean/issues).*
+*If you are the author of a prompt included here and have concerns about attribution or use, please [open an issue](https://github.com/newfound-labs/promptlean/issues).*

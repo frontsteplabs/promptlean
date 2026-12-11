@@ -3,8 +3,8 @@ const PL = window.PL = {};
 
 // Derive the site root from this script's own URL so the data path is always
 // correct regardless of subdirectory depth (GitHub Pages, local file, etc.)
-// e.g. "https://frontsteplabs.github.io/promptlean/assets/js/main.js"
-//  → "https://frontsteplabs.github.io/promptlean/"
+// e.g. "https://newfound-labs.github.io/promptlean/assets/js/main.js"
+//  → "https://newfound-labs.github.io/promptlean/"
 const _scriptEl = document.currentScript;
 PL.BASE = _scriptEl
   ? new URL('../..', _scriptEl.src).href          // up from assets/js/ → root
@@ -195,7 +195,7 @@ PL.fetchGithubStars = async () => {
   try {
     const cached = sessionStorage.getItem('pl-gh-stars');
     if (cached) { el.textContent = cached; return; }
-    const res = await fetch('https://api.github.com/repos/frontsteplabs/promptlean', {
+    const res = await fetch('https://api.github.com/repos/newfound-labs/promptlean', {
       headers: { Accept: 'application/vnd.github+json' }
     });
     if (!res.ok) return;

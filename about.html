@@ -25,7 +25,7 @@
       <a href="contribute.html" class="nav-link">Contribute</a>
     </div>
     <div class="nav-actions">
-      <a href="https://github.com/frontsteplabs/promptlean" target="_blank" rel="noopener" class="github-star-btn">
+      <a href="https://github.com/newfound-labs/promptlean" target="_blank" rel="noopener" class="github-star-btn">
         <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 .25a7.75 7.75 0 1 0 0 15.5A7.75 7.75 0 0 0 8 .25Zm0 1.5a6.25 6.25 0 1 1 0 12.5A6.25 6.25 0 0 1 8 1.75Zm-.25 3.25a.75.75 0 0 1 .5 0l.963 2.97 3.124.022a.75.75 0 0 1 .44 1.354l-2.527 1.82.972 2.95a.75.75 0 0 1-1.154.838L8 12.845l-2.068 1.414a.75.75 0 0 1-1.154-.838l.972-2.95-2.527-1.82a.75.75 0 0 1 .44-1.354l3.124-.022L7.75 5Z"/></svg>
         <span>Star</span><span class="gh-star-sep">|</span><span id="gh-stars"></span>
       </a>
@@ -123,9 +123,9 @@
       <div class="prompt-block mb-4">
         <div class="prompt-block-header">
           <span class="badge badge-cat">Endpoint</span>
-          <button class="copy-btn" onclick="PL.copy('https://raw.githubusercontent.com/frontsteplabs/promptlean/main/data/prompts.json')">⧉ Copy URL</button>
+          <button class="copy-btn" onclick="PL.copy('https://raw.githubusercontent.com/newfound-labs/promptlean/main/data/prompts.json')">⧉ Copy URL</button>
         </div>
-        <pre class="prompt-text" style="color: var(--accent-light);">https://raw.githubusercontent.com/frontsteplabs/promptlean/main/data/prompts.json</pre>
+        <pre class="prompt-text" style="color: var(--accent-light);">https://raw.githubusercontent.com/newfound-labs/promptlean/main/data/prompts.json</pre>
       </div>
 
       <div style="display: flex; flex-direction: column; gap: 12px;">
@@ -136,7 +136,7 @@
             <button class="copy-btn" onclick="copySnippet('snippet-js')">⧉ Copy</button>
           </div>
           <pre class="prompt-text" id="snippet-js">const res = await fetch(
-  'https://raw.githubusercontent.com/frontsteplabs/promptlean/main/data/prompts.json'
+  'https://raw.githubusercontent.com/newfound-labs/promptlean/main/data/prompts.json'
 );
 const { prompts } = await res.json();
 
@@ -153,7 +153,7 @@ console.log(leanPrompt); // "Review this code. Flag bugs..."</pre>
           </div>
           <pre class="prompt-text" id="snippet-py">import requests
 
-URL = "https://raw.githubusercontent.com/frontsteplabs/promptlean/main/data/prompts.json"
+URL = "https://raw.githubusercontent.com/newfound-labs/promptlean/main/data/prompts.json"
 prompts = requests.get(URL).json()["prompts"]
 
 # Find a prompt and pick the balanced variant
@@ -168,7 +168,7 @@ print(f"{tokens} tokens: {prompt_text[:60]}...")</pre>
             <span class="badge badge-cat">curl</span>
             <button class="copy-btn" onclick="copySnippet('snippet-curl')">⧉ Copy</button>
           </div>
-          <pre class="prompt-text" id="snippet-curl">curl -s https://raw.githubusercontent.com/frontsteplabs/promptlean/main/data/prompts.json \
+          <pre class="prompt-text" id="snippet-curl">curl -s https://raw.githubusercontent.com/newfound-labs/promptlean/main/data/prompts.json \
   | jq '.prompts[] | select(.id == "code-review") | .variants.lean.prompt'</pre>
         </div>
 
@@ -219,7 +219,7 @@ print(f"{tokens} tokens: {prompt_text[:60]}...")</pre>
       <h2 style="margin-bottom: 10px;">Open source, MIT license</h2>
       <p style="margin-bottom: 20px; max-width: 480px; margin-left: auto; margin-right: auto;">PromptLean is fully open. Every prompt is in <code style="font-family: var(--font-mono); font-size: 0.85em;">data/prompts.json</code>. Fork it, use it, add to it.</p>
       <div class="flex-center gap-3" style="justify-content: center; flex-wrap: wrap;">
-        <a href="https://github.com/frontsteplabs/promptlean" class="btn btn-primary" target="_blank">View on GitHub</a>
+        <a href="https://github.com/newfound-labs/promptlean" class="btn btn-primary" target="_blank">View on GitHub</a>
         <a href="contribute.html" class="btn btn-ghost">Contribute a Prompt</a>
       </div>
     </div>
@@ -237,8 +237,8 @@ print(f"{tokens} tokens: {prompt_text[:60]}...")</pre>
     <div class="footer-links">
       <a href="about.html" class="footer-link">About</a>
       <a href="contribute.html" class="footer-link">Contribute</a>
-      <a href="https://github.com/frontsteplabs/promptlean/blob/main/ATTRIBUTION.md" class="footer-link" target="_blank">Attribution</a>
-      <a href="https://github.com/frontsteplabs/promptlean" class="footer-link" target="_blank">GitHub</a>
+      <a href="https://github.com/newfound-labs/promptlean/blob/main/ATTRIBUTION.md" class="footer-link" target="_blank">Attribution</a>
+      <a href="https://github.com/newfound-labs/promptlean" class="footer-link" target="_blank">GitHub</a>
     </div>
   </div>
 </footer>

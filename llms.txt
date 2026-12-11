@@ -11,11 +11,11 @@
 
 ## Live site
 
-https://frontsteplabs.github.io/promptlean/
+https://newfound-labs.github.io/promptlean/
 
 ## Source code
 
-https://github.com/frontsteplabs/promptlean
+https://github.com/newfound-labs/promptlean
 
 ## Categories (70 prompts)
 
